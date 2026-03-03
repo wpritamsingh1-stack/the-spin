@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>THE SPIN - HAPPY YAOSANG 2026</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body{
+  text-align:center;
+  font-family:Arial;
+  background:linear-gradient(45deg,#ff0080,#ff8c00);
+  color:white;
+}
+button{
+  padding:12px 25px;
+  font-size:16px;
+  border:none;
+  border-radius:8px;
+  margin:10px;
+}
+#spinBtn{display:none;background:gold;}
+.bottom-ad{
+  position:fixed;
+  bottom:0;
+  width:100%;
+  background:white;
+  text-align:center;
+}
+</style>
+</head>
+<body>
+
+<h1>🎡 THE SPIN</h1>
+<h2>HAPPY YAOSANG 2026 🥳</h2>
+<h3>By MPSU PARTY 🙏</h3>
+
+<button onclick="unlockSpin()">Watch Sponsor Message</button>
+<button id="spinBtn" onclick="spin()">SPIN NOW</button>
+
+<p id="result"></p>
+
+<div class="bottom-ad">
+<p>Advertisement</p>
+</div>
+
+<script>
+function unlockSpin(){
+  document.getElementById("result").innerHTML="Loading Sponsor...";
+  setTimeout(function(){
+    document.getElementById("spinBtn").style.display="inline-block";
+    document.getElementById("result").innerHTML="Spin Unlocked!";
+  },5000);
+}
+
+function spin(){
+  let random=Math.random();
+  let prize="";
+
+  if(random < 0.001){
+    prize="🍎 iPhone 17 Winner!";
+  }
+  else if(random < 0.003){
+    prize="💰 ₹50,000 Winner!";
+  }
+  else if(random < 0.02){
+    prize="💵 ₹5,000 Winner!";
+  }
+  else if(random < 0.07){
+    prize="💸 ₹500 Winner!";
+  }
+  else{
+    prize="❌ Better Luck Next Time";
+  }
+
+  document.getElementById("result").innerHTML=prize;
+}
+</script>
+
+</body>
+</html>
